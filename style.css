@@ -132,8 +132,8 @@ body {
   border-radius: 5px;
   width: 300px;
   padding: 10px;
+  margin-left: 15px;
 }
-
 .profile {
   height: 30px;
   width: 30px;
@@ -156,7 +156,7 @@ body {
   padding: 5px;
   position: fixed;
   top: 0;
-  gap: 659px;
+  gap: 641px;
   display: flex;
   justify-content: space-around;
   z-index: 1;
@@ -362,7 +362,7 @@ body {
 .appoinments-card {
   width: 200px;
   text-align: center;
-  border-radius: 2px;
+  border-radius: 10px;
   padding: 5px;
   box-shadow: 2px 2px 2px 1px #aba9a9;
   padding-top: 10px;
@@ -416,4 +416,7 @@ body {
     width: 250px;
     /* prevent shrinking on mobile toggle */
   }
+}
+.report-entire-inner{
+  margin-left: 230px;
 }
